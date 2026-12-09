@@ -1,0 +1,2 @@
+"""CareTrack backend application package."""
+
